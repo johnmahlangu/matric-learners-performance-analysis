@@ -24,7 +24,7 @@ To reproduce the split, place an authorised copy of the cleaned workbook at `dat
 
 ## Wider team workflow
 
-The team also performed exploratory data analysis, data cleaning, visualisation, multiple linear regression, logistic regression, model refinement and assumption checks. The consolidated data analysis script includes these broader team sections; they should not all be represented as my individual work.
+The team also performed exploratory data analysis, data cleaning, multiple linear regression, logistic regression, model refinement and assumption checks. The consolidated data analysis script includes these broader team sections; they should not all be represented as my individual work.
 
 ## Selected test-set results
 
