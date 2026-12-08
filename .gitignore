@@ -1,0 +1,19 @@
+# Local datasets and generated workbooks
+data/*.xlsx
+data/*.xls
+data/*.csv
+!data/.gitkeep
+
+# Generated reports and figures
+reports/*
+!reports/.gitkeep
+*.png
+*.jpg
+*.jpeg
+
+# Python cache / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
