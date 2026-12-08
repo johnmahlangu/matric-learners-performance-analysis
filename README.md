@@ -2,7 +2,7 @@
 
 A collaborative statistical analysis project completed for **STTN 327**. The project investigated factors associated with South African matric learners' average marks and explored whether the data could be used to predict average marks and pass/fail outcomes.
 
-> **Academic group project:** This repository documents collaborative work. My individual contribution included preparing the reproducible 80:20 data split, conducting statistical hypothesis tests, and evaluating the models on the held-out test set. The consolidated analysis script includes sections completed by other group members; those sections are identified as the wider team workflow below.
+> **Academic group project:** This repository documents collaborative work. My individual contribution included preparing the reproducible 80:20 data split, conducting statistical hypothesis tests, and evaluating the models on the held-out test set. The consolidated analysis script includes sections completed by other group members.
 
 ## Project questions
 
@@ -12,9 +12,9 @@ A collaborative statistical analysis project completed for **STTN 327**. The pro
 
 ## Dataset and privacy
 
-The project dataset contained **801 learners**. It was split into 80% training data and 20% testing data. **The dataset is not included in this repository.** Do not publish learner-level records or identifying information. Only use a dataset if you have permission to share it and it has been appropriately anonymised.
+The project dataset contained **801 learners**. It was split into 80% training data and 20% testing data. **The dataset is not included in this repository.** 
 
-To reproduce the split, place an authorised copy of the cleaned workbook at `data/cleaned_matric_data.xlsx`. The splitting script creates `data/train_set.xlsx` and `data/test_set.xlsx`. These generated data files are excluded from Git.
+To reproduce the split, place an authorised copy of the cleaned workbook at `data/cleaned_matric_data.xlsx`. The splitting script creates `data/train_set.xlsx` and `data/test_set.xlsx`. These generated data files are excluded from Github.
 
 ## My contribution
 
@@ -24,7 +24,7 @@ To reproduce the split, place an authorised copy of the cleaned workbook at `dat
 
 ## Wider team workflow
 
-The team also performed exploratory data analysis, data cleaning, visualisation, multiple linear regression, logistic regression, model refinement and assumption checks. The consolidated reference script includes these broader team sections; they should not all be represented as my individual work.
+The team also performed exploratory data analysis, data cleaning, visualisation, multiple linear regression, logistic regression, model refinement and assumption checks. The consolidated data analysis script includes these broader team sections; they should not all be represented as my individual work.
 
 ## Selected test-set results
 
@@ -64,9 +64,3 @@ These are the corrected test-set values confirmed for the project.
 3. Run: `python src/split_data.py`
 
 The script writes `data/train_set.xlsx` and `data/test_set.xlsx`.
-
-## Limitations
-
-The consolidated group analysis script has not been fully refactored or tested as a reproducible package. Review and test it before running the full analysis; the original consolidated script contains workflow issues, including a missing `train_test_split` import and a residual variable referenced before it is assigned. The reported results are documented project results and are not a guarantee that the reference script will reproduce them without further fixes.
-
-The findings describe associations in the supplied dataset; they do not establish that any predictor causes higher or lower marks.
