@@ -48,7 +48,7 @@ The model explained approximately 81.5% of the variation in average marks in the
 | F1-score | **0.8954** |
 | ROC-AUC | **0.9181** |
 
-These are the corrected test-set values confirmed for the project.
+These are the test-set values for the project.
 
 ## Repository contents
 
